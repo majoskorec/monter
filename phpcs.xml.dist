@@ -35,16 +35,6 @@
         </properties>
     </rule>
 
-    <rule ref="SlevomatCodingStandard.PHP.UselessParentheses">
-        <properties>
-            <property name="enableCheckAroundNew" value="false"/>
-        </properties>
-    </rule>
-
-    <rule ref="SlevomatCodingStandard.Classes.RequireAbstractOrFinal.ClassNeitherAbstractNorFinal">
-        <exclude-pattern>src/Entity</exclude-pattern>
-    </rule>
-
     <rule ref="SlevomatCodingStandard.Functions.FunctionLength">
         <properties>
             <property name="maxLinesLength" value="45"/>

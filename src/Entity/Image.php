@@ -13,7 +13,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 
 #[ORM\Entity]
 #[ORM\Table(name: 'image')]
-class Image implements Stringable
+final class Image implements Stringable
 {
     #[ORM\Id]
     #[ORM\Column(name: 'id', type: Types::INTEGER)]

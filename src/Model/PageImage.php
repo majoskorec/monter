@@ -6,11 +6,11 @@ namespace App\Model;
 
 use App\Entity\Image;
 
-final class PageImage
+final readonly class PageImage
 {
     public function __construct(
-        public readonly string $typ,
-        public readonly ?Image $image,
+        public string $typ,
+        public ?Image $image,
     ) {
     }
 

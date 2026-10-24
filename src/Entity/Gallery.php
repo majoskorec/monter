@@ -16,7 +16,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: GalleryRepository::class)]
 #[ORM\Table(name: 'gallery')]
 #[UniqueEntity(fields: ['urlKey', 'page'])]
-class Gallery implements Stringable
+final class Gallery implements Stringable
 {
     #[ORM\Id]
     #[ORM\Column(name: 'id', type: Types::INTEGER)]

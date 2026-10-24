@@ -17,7 +17,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity]
 #[ORM\Table(name: 'page')]
 #[UniqueEntity('urlKey')]
-class Page implements Stringable
+final class Page implements Stringable
 {
     public const string IMG_TITLE = 'title';
     public const string IMG_BUTTON = 'button';
