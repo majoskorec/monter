@@ -28,7 +28,7 @@ grumphp:
       ]
       sniffs: [ ]
       triggered_by: [ php ]
-    phpcsfixer2:
+    phpcsfixer:
       cache_file: '.php-cs-fixer.cache'
       allow_risky: true
       config: '.php-cs-fixer.dist.php'
@@ -38,8 +38,6 @@ grumphp:
       diff: true
       triggered_by: [ 'php' ]
     phplint: ~
-#    phpmd:
-#      ruleset: ['phpmd.xml']
     phpparser:
       ignore_patterns: []
       php_version: '8.5'
@@ -79,6 +77,9 @@ grumphp:
       threads: 1
       triggered_by: [ 'php' ]
       show_info: true
+    phpunitbridge:
+      config_file: 'phpunit.xml.dist'
+      always_execute: true
     phpversion: ~
     twigcs:
       path: 'templates/'
