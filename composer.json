@@ -39,8 +39,8 @@
         "symfony/web-link": "~8.2.2",
         "symfony/yaml": "~8.2.2",
         "symfonycasts/sass-bundle": "^0.10.0",
-        "twig/extra-bundle": "^3.31",
-        "twig/twig": "^3.31.1"
+        "twig/extra-bundle": "^3.32",
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.59",
@@ -63,7 +63,7 @@
         "symfony/phpunit-bridge": "~8.2.1",
         "symfony/stopwatch": "~8.2.0",
         "symfony/web-profiler-bundle": "~8.2.2",
-        "vimeo/psalm": "^7.45.0",
+        "vimeo/psalm": "^7.46.0",
         "weirdan/doctrine-psalm-plugin": "^2.13.1"
     },
     "replace": {
